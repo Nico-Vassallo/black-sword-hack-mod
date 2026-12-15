@@ -2,9 +2,21 @@
 
 This repository contains an unofficial implemementation of The Black Sword Hack for the FoundryVTT.
 
-## Foreword
+## License
 
+Code in this repository is licensed under the MIT License — see [LICENSE](LICENSE).
+
+This project implements rules from **Black Sword Hack: Ultimate Chaos Edition**,
+based on the *Ultimate Chaos Edition — System Reference Document V1.0.2* by
+Alexandre “Kobayashi” Jeannette, published by The Merry Mushmen, under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See
+[ATTRIBUTION.md](ATTRIBUTION.md) for full attribution and third-party notices.
+
+## Original Author's License Notice
+
+```
 This work is totally free to use and comes with a very liberal license.
+```
 
 ## Fork and Original Work
 
